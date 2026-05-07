@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mai Chi's Portfolio | Aesthetic Edition</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #fdfaf7;
+            --accent-pink: #e8d3cf;
+            --soft-sage: #b5baaf;
+            --text-dark: #4a4a4a;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+        }
+
+        h1, h2, h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 500;
+        }
+
+        /* --- SECTION 1: CREATIVE CV --- */
+        .section-cv {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 50px 10%;
+            background: linear-gradient(135deg, #fdfaf7 0%, #f7f0eb 100%);
+        }
+
+        .cv-container {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 50px;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 15px 15px 40px rgba(0,0,0,0.03);
+            position: relative;
+        }
+
+        .profile-img-slot {
+            width: 100%;
+            aspect-ratio: 3/4;
+            background: var(--accent-pink);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 8px solid var(--white);
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.05);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .profile-img-slot::after {
+            content: 'Chèn ảnh 3x4 của Chi ở đây';
+            font-size: 0.8rem;
+            color: #888;
+            text-align: center;
+        }
+
+        .cv-content h1 {
+            font-size: 3.5rem;
+            margin: 0;
+            color: var(--text-dark);
+        }
+
+        .cv-info {
+            margin-top: 20px;
+            border-left: 2px solid var(--soft-sage);
+            padding-left: 20px;
+        }
+
+        .cv-info p {
+            margin: 8px 0;
+            font-size: 1.1rem;
+            letter-spacing: 1px;
+        }
+
+        .purpose-box {
+            margin-top: 30px;
+            font-style: italic;
+            color: #777;
+            background: #fafafa;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .btn-next {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 30px;
+            background: var(--soft-sage);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: 0.3s;
+            font-size: 0.9rem;
+        }
+
+        .btn-next:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(181, 186, 175, 0.4);
+        }
+
+        /* --- SECTION 2: PROJECT GRID (PINTEREST STYLE) --- */
+        .section-projects {
+            padding: 100px 10%;
+            background: var(--white);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background: var(--bg-color);
+            border-radius: 15px;
+            padding: 25px;
+            transition: 0.4s;
+            border: 1px solid transparent;
+        }
+
+        .project-card:hover {
+            border-color: var(--accent-pink);
+            transform: scale(1.02);
+        }
+
+        .project-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        .project-meta {
+            font-size: 0.85rem;
+            margin-bottom: 15px;
+            color: #888;
+        }
+
+        .link-attach {
+            display: block;
+            margin-top: 15px;
+            color: var(--soft-sage);
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+        }
+
+        /* --- SECTION 3: CONCLUSION (SCRAPBOOK STYLE) --- */
+        .section-conclusion {
+            padding: 100px 15%;
+            background: var(--accent-pink);
+            text-align: center;
+        }
+
+        .conclusion-card {
+            background: var(--white);
+            padding: 60px;
+            border-radius: 30px;
+            box-shadow: 10px 10px 0px rgba(0,0,0,0.05);
+        }
+
+        .conclusion-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            text-align: left;
+            margin-top: 40px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .cv-container, .conclusion-grid { grid-template-columns: 1fr; }
+            .cv-content h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="section-cv" id="page1">
+        <div class="cv-container">
+            <div class="profile-img-slot">
+                </div>
+            <div class="cv-content">
+                <h1>Mai Chi.</h1>
+                <div class="cv-info">
+                    <p><strong>Major:</strong> Khoa Ngôn ngữ & Văn hóa Anh</p>
+                    <p><strong>Student ID:</strong> 25040042</p>
+                    <p><strong>Interests:</strong> Photography, Aesthetic Art, Languages.</p>
+                </div>
+                
+                <div class="purpose-box">
+                    <strong>Mục tiêu Portfolio:</strong> <br>
+                    "Thể hiện các kỹ năng số đã học, lưu trữ sản phẩm cá nhân để dễ dàng truy cập và chia sẻ với mọi người."
+                </div>
+
+                <a href="#page2" class="btn-next">Xem các dự án của mình ➔</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-projects" id="page2">
+        <h2 class="section-title">My Digital Garden</h2>
+        <div class="project-grid">
+            
+            <div class="project-card">
+                <div class="project-meta">Project 01</div>
+                <h3>Máy tính và các thiết bị ngoại vi</h3>
+                <p><small>Mục tiêu: Hiểu về cấu trúc phần cứng và thiết bị bổ trợ.</small></p>
+                <p>Tóm tắt: Phân tích các thành phần máy tính hiện đại.</p>
+                <a href="#" class="link-attach">View Product ↗</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-meta">Project 02</div>
+                <h3>Khai thác dữ liệu và thông tin</h3>
+                <p><small>Mục tiêu: Kỹ năng tìm kiếm và lọc dữ liệu số.</small></p>
+                <p>Tóm tắt: Cách tối ưu hóa công cụ tìm kiếm cho nghiên cứu.</p>
+                <a href="#" class="link-attach">View Product ↗</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-meta">Project 03</div>
+                <h3>Tổng quan về trí tuệ nhân tạo</h3>
+                <p><small>Mục tiêu: Cập nhật xu hướng AI trong giáo dục.</small></p>
+                <p>Tóm tắt: Ứng dụng AI vào học thuật và đời sống.</p>
+                <a href="#" class="link-attach">View Product ↗</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-meta">Project 04</div>
+                <h3>Giao tiếp & Hợp tác môi trường số</h3>
+                <p><small>Mục tiêu: Nâng cao kỹ năng làm việc nhóm từ xa.</small></p>
+                <p>Tóm tắt: Sử dụng các công cụ cloud để cộng tác.</p>
+                <a href="#" class="link-attach">View Product ↗</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-meta">Project 05</div>
+                <h3>Sáng tạo nội dung số</h3>
+                <p><small>Mục tiêu: Xây dựng thương hiệu cá nhân qua hình ảnh.</small></p>
+                <p>Tóm tắt: Thiết kế visual và biên tập nội dung.</p>
+                <a href="#" class="link-attach">View Product ↗</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-meta">Project 06</div>
+                <h3>An toàn & Liêm chính học thuật</h3>
+                <p><small>Mục tiêu: Bảo mật thông tin và đạo đức mạng.</small></p>
+                <p>Tóm tắt: Quy tắc ứng xử và bảo vệ dữ liệu cá nhân.</p>
+                <a href="#" class="link-attach">View Product ↗</a>
+            </div>
+
+        </div>
+        <div style="text-align: center; margin-top: 50px;">
+            <a href="#page3" class="btn-next" style="background: var(--accent-pink); color: var(--text-dark);">Xem phần Tổng kết</a>
+        </div>
+    </section>
+
+    <section class="section-conclusion" id="page3">
+        <div class="conclusion-card">
+            <h2 style="font-size: 2.5rem;">Kết thúc hành trình.</h2>
+            
+            <div class="conclusion-grid">
+                <div>
+                    <h3>Trải nghiệm & Cảm nhận</h3>
+                    <p>Xây dựng Portfolio này không chỉ là một bài tập, mà là cơ hội để mình nhìn lại quá trình trưởng thành trong môi trường đại học.</p>
+                </div>
+                <div>
+                    <h3>Kiến thức đạt được</h3>
+                    <p>Khả năng thiết kế web cơ bản, tư duy hệ thống và cách trình bày sản phẩm một cách chuyên nghiệp.</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 40px; border-top: 1px solid #eee; padding-top: 20px;">
+                <h3>Điểm tâm đắc & Thách thức</h3>
+                <p><strong>Tâm đắc:</strong> Giao diện mang đậm dấu ấn cá nhân "Aesthetic Girl".</p>
+                <p><strong>Thách thức:</strong> Việc kết hợp giữa tính kỹ thuật của GitHub và tính nghệ thuật của Pinterest.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 40px; text-align: center; color: #aaa; font-size: 0.8rem;">
+        Made with ♡ by Mai Chi - 25040042
+    </footer>
+
+</body>
+</html>
